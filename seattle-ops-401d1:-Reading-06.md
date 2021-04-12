@@ -1,0 +1,3 @@
+Encrypting files in transfer helps prevent MitM attacks and the like. It provides confidentiality for companies attempting to keep information private. It provides integrity by preventing files from being tampered. Encryption can also allow availability by keeping system safe from attacks, meaning more uptime.
+
+MD5, SHA-1, or SHA-256 are hash algorithms that scramble data, making it more difficult for threat actors to crack the data. This is often use to hide passwords or to test if the files you're downloading have been tampered with. It the hash value doesn't match what the site says is the value, there's a good chance those files have been corrupted or bugged.  
