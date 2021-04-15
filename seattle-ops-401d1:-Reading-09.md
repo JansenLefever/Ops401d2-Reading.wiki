@@ -1,0 +1,3 @@
+PKI (Public Key Infrastructure) is an authentication method used to identify entities for encryption keys. Users sign a digitally document that allows creates a certificate authority (CA) that verifies that the user is who they say they are. PKIs have to meet the X.509v3 standard. PKIs grant access to servers thru a secure connection, helping to prevent MitM attacks. 
+
+CAs, however, are not fool proof. They can be given to almost anyone, allowing people to create false CAs, create a key and access servers that they are not technically allowed to operate. 
