@@ -1,0 +1,1 @@
+Splunk has the ability to detect ransomware attacks before they happen. Using ES Content Update (ESCU) it alerts the SOC team members of when a file with  ransomware-like traits enters the system, allowing the team to response in apt time to stop the attack from getting any further. With ransomware atttacks on the rise, this is a powerful defensive tool. 
