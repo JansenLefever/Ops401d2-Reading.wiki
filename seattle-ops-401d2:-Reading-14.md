@@ -1,0 +1,1 @@
+IDSs act as a smoke detector for cyber attacks. They warn the admin that a specific packet that is know for causing trouble is moving around their system. This helps let the admin get a head start on threats, and can help create plans to mitigate it. It can show where a system has weakness. They do not stop attacks however. IPS can work with an IDS to help prevent attacks.  
