@@ -1,0 +1,3 @@
+Cloud watch is AWS's way for creating integrated log collecting, parsing and monitoring. In a similar way as a standard SIEM, it has three stages to it, events, rules and Targets. Events are generated in four ways, then the rules go through and match incoming events to their respective targets. Then targets process the events. Agents can be applied to instances to send events to different targets. With the use of machine learning, logs can be checked for anomalies activity. 
+
+It sounds like reading logs with cloud will be interesting.  
