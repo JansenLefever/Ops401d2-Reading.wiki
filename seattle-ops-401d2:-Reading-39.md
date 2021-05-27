@@ -1,0 +1,1 @@
+Okay, so the biggest take away is the SQL is a big deal and that I should probably spend some time digging deep into it. I'll probably look into some course after school to get into SQL.  
